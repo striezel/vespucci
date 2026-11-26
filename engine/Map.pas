@@ -184,7 +184,7 @@ type
                        watery squares (false)
 
         remarks:
-            Only call this once for a genarates map. For maps loaded from a
+            Only call this once for a generated map. For maps loaded from a
             file, never ever call that function, because loaded maps already
             have their special resources set.
       }
@@ -479,7 +479,7 @@ begin
       h_x:= Random(cMap_X);
     until (h_x>radius) and (h_x<cMap_X-radius);
 
-    { For the y-position: Too much checks will lead to isolated artic lines
+    { For the y-position: Too much checks will lead to isolated arctic lines
       at the bottom and top of the map. Too few checks will lead to no
       (northern or southern) east-west passage to the "Pacific Ocean", because
       it will be blocked by land.
@@ -562,7 +562,7 @@ begin
           new_x:= h_x;
           new_y:= h_y+1;
         end;
-      //Now (new_x,new_y) should be coordinates of lowest adjecent tile. If
+      //Now (new_x,new_y) should be coordinates of lowest adjacent tile. If
       // (new_x,new_y) equals (h_x,h_y), then we are already at the lowest.
       //In that case, just create a lake there by making that tile below zero.
       if (new_x=h_x) and (new_y=h_y) then

@@ -1425,7 +1425,7 @@ begin
         end//if IsShip
         else focused.Move(direc, temp_Map, dat);
       end;//if direc<>dirNone
-      //check if unit moved out of sight, and center on it, if neccessary
+      //check if unit moved out of sight, and center on it, if necessary
       if focused<>nil then
       begin
         if ((focused.GetPosX<=OffsetX) or (focused.GetPosY<=OffsetY) or
@@ -2605,7 +2605,7 @@ begin
       end;
       glDisable(GL_TEXTURE_2D);
       glDisable(GL_ALPHA_TEST);
-    end;//if u_arr länger als 0
+    end;//if u_arr longer than 0
 
     //check for movable unit in field and draw it
     if (mouse.down) then
@@ -3224,7 +3224,7 @@ begin
   // --- number of bells
   WriteText(IntToStr(EuroNat.GetLibertyBells), 1.0, y_Fields-2.0);
   //attitudes
-  { attitide not implemented yet, so display static values }
+  { attitude not implemented yet, so display static values }
   WriteText(dat.GetLang.GetReportString(rlsRebelAttitude)+': 0%    '
             +dat.GetLang.GetReportString(rlsLoyalAttitude)+': 100%',
             0.5, y_Fields-3.5);
@@ -3547,7 +3547,7 @@ begin
   glDisable(GL_ALPHA_TEST);
   glDisable(GL_TEXTURE_2D);
 
-  //seperating lines
+  //separating lines
   glColor3f(0.0, 0.0, 0.0);
   glLineWidth(2.0);
   glBegin(GL_LINES);
@@ -4003,7 +4003,7 @@ begin
   {$IFDEF DEBUG_CODE}
   WriteDebugLn('Entered TGui.DrawMessage');
   {$ENDIF}
-  //show message, where neccessary
+  //show message, where necessary
   if msg.txt<>'' then
   begin
     if length(msg.options)=0 then
