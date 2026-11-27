@@ -187,7 +187,7 @@ type
 
         remarks:
             This function is not used during new round calculations (too
-            inefficent), but for AI stuff only.
+            inefficient), but for AI stuff only.
       }
       function GetFieldProduction(const AMap: TMap; const gt: TGoodType; const HasHudson: Boolean): Integer;
 
@@ -203,7 +203,7 @@ type
 
         remarks:
             This function is used for AI stuff only.
-            Returning zero for both x and y means that an error occured or no
+            Returning zero for both x and y means that an error occurred or no
             field could be found.
       }
       procedure GetBestFieldForGood(var x, y: Integer; const AMap: TMap; const gt: TGoodType; const work_unit: TUnit=nil);
@@ -335,7 +335,7 @@ type
             fs - the file stream the colony has to be saved to
 
         remarks:
-            The file stream already has to be openend and has to be ready for
+            The file stream already has to be opened and has to be ready for
             writing.
       }
       function SaveToStream(var fs: TFileStream): Boolean; override;
@@ -689,7 +689,7 @@ begin
   end;//if
 end;//func
 
-//Note: This function is not used during new round calculations (too inefficent), but for AI stuff
+//Note: This function is not used during new round calculations (too inefficient), but for AI stuff
 function TColony.GetFieldProduction(const AMap: TMap; const gt: TGoodType; const HasHudson: Boolean): Integer;
 var i, j: Integer;
 begin

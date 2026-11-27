@@ -172,7 +172,7 @@ type
       }
       procedure InitialFoundingFathers;
 
-      { sets some auxillary, menu-related values }
+      { sets some auxiliary, menu-related values }
       procedure SetMenuHelpers;
 
       { returns the number of menu options in a certain category
@@ -363,14 +363,14 @@ type
 
         remarks:
             The value of level must be within [1;3]. Otherwise a string that
-            says "nothing" (or similar in the choosen language) is returned.
+            says "nothing" (or similar in the chosen language) is returned.
       }
       function GetBuildingName(const which: TBuildingType; const level: Byte): string;
 
       { returns a string related to construction of buildings
 
         parameters:
-            which - indicates the requestes string/message
+            which - indicates the requested string/message
       }
       function GetBuildingString(const which: TBuildingString): string;
 
@@ -448,7 +448,7 @@ type
             Depending on the content of the given file, this function may also
             only load certain parts of the language data, i.e. if the file does
             not contain data for all strings that TLanguage can hold. It is
-            therefore advised to call InitialValues() befor calling
+            therefore advised to call InitialValues() before calling
             LoadFromFile(), because this way you'll have a defined content for
             the strings not covered in the given file.
       }
