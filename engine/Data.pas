@@ -36,24 +36,24 @@ const
   { string constants that hold various (relative) paths used by vespucci }
   data_path = 'data' + path_delimiter;
   //path of America map file
-  america_map_path = data_path +'america'+path_delimiter+'america.vmd';
-  img_path = data_path+'img'+path_delimiter;
+  america_map_path = data_path + 'america' + path_delimiter + 'america.vmd';
+  img_path = data_path + 'img' + path_delimiter;
   //path of images for good icons
-  good_img_path = img_path+'goods'+path_delimiter;
+  good_img_path = img_path + 'goods' + path_delimiter;
   //path of terrain images
-  terrain_img_path = img_path+'terrain'+path_delimiter;
+  terrain_img_path = img_path + 'terrain' + path_delimiter;
   //path of unit icons
-  unit_img_path = img_path+'units'+path_delimiter;
+  unit_img_path = img_path + 'units' + path_delimiter;
   //path of state icons for units
-  state_img_path = unit_img_path+'state'+path_delimiter;
+  state_img_path = unit_img_path + 'state' + path_delimiter;
   //directory that holds the images of colonies
-  colony_img_path = img_path+'colony'+path_delimiter;
+  colony_img_path = img_path + 'colony' + path_delimiter;
   //directory that holds the images of buildings
-  building_img_path = colony_img_path+'building'+path_delimiter;
+  building_img_path = colony_img_path + 'building' + path_delimiter;
   //directory that holds the images of Indian settlements
-  tribe_img_path = img_path+'tribe'+path_delimiter;
-  //directoy that holds the saved games
-  save_path = data_path+'saves'+path_delimiter;
+  tribe_img_path = img_path + 'tribe' + path_delimiter;
+  //directory that holds the saved games
+  save_path = data_path + 'saves' + path_delimiter;
 
   { header signatures for data files }
   cDataFileHeader = 'VDD';
@@ -484,14 +484,14 @@ type
               procedure UpdateAITasksIndian(const num_Nation: LongInt);
 
               { calls NewRound for all AI-controlled nations whose nation number
-                is less than player's numer, i.e. all nations that move before
+                is less than player's number, i.e. all nations that move before
                 the player
               }
               procedure ProcessNationsBeforePlayer;
 
               { calls NewRound for all AI-controlled nations whose nation number
-                is greater than player's numer, i.e. all nations that move after
-                the player, and advances the year
+                is greater than player's number, i.e. all nations that move
+                after the player, and advances the year
               }
               procedure ProcessNationsAfterPlayer;
 
