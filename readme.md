@@ -14,10 +14,8 @@ also works on Linux and macOS with the help of the
 
 ## Build status
 
-* GitLab:
-[![GitLab pipeline status](https://gitlab.com/striezel/vespucci/badges/master/pipeline.svg)](https://gitlab.com/striezel/vespucci/-/pipelines)
-* GitHub:
-[![GitHub CI status](https://github.com/striezel/vespucci/workflows/GitHub-CI/badge.svg)](https://github.com/striezel/vespucci/actions)
+* [![GitLab pipeline status](https://gitlab.com/striezel/vespucci/badges/master/pipeline.svg)](https://gitlab.com/striezel/vespucci/-/pipelines)
+* [![GitHub CI status](https://github.com/striezel/vespucci/workflows/GitHub-CI/badge.svg)](https://github.com/striezel/vespucci/actions)
 
 ## Building from source
 
@@ -36,7 +34,7 @@ All of that can usually be installed by typing
 
 or
 
-    # Debian 12
+    # Debian 12 and later versions
     apt-get install fp-compiler fp-units-gfx libglut3.12 git
 
 or
